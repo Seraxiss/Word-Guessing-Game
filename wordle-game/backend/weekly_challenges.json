@@ -1,0 +1,19 @@
+[
+  {
+    "id": "2026-W25",
+    "weekLabel": "25. Hafta",
+    "startDate": "2026-06-15T00:00:00.000Z",
+    "endDate":   "2026-06-21T23:59:59.000Z",
+    "lang": "tr",
+    "active": true,
+    "words": [
+      { "day": 1, "word": "MASA",    "length": 4, "category": "Genel" },
+      { "day": 2, "word": "TARAK",   "length": 5, "category": "Genel" },
+      { "day": 3, "word": "YAGMUR",  "length": 6, "category": "Genel" },
+      { "day": 4, "word": "SAAT",    "length": 4, "category": "Genel" },
+      { "day": 5, "word": "KADIN",   "length": 5, "category": "Genel" },
+      { "day": 6, "word": "PENCERE", "length": 7, "category": "Genel" },
+      { "day": 7, "word": "BALIK",   "length": 5, "category": "Genel" }
+    ]
+  }
+]

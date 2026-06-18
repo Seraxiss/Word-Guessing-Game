@@ -1,0 +1,99 @@
+[
+  {
+    "id": "a70fecca-fc80-410a-9d8d-287b04a9150d",
+    "creatorId": 2,
+    "creatorUsername": "seraxis",
+    "word": "ELMAS",
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "",
+    "createdAt": "2026-06-18T11:26:20.395Z",
+    "expiresAt": "2026-06-19T11:26:20.395Z",
+    "plays": [
+      {
+        "userId": 2,
+        "username": "seraxis",
+        "won": true,
+        "attempts": 2,
+        "playedAt": "2026-06-18T11:26:40.115Z"
+      }
+    ],
+    "maxPlays": 10
+  },
+  {
+    "id": "99c1716d-6cf4-493e-af4c-0402c495cab6",
+    "creatorId": 2,
+    "creatorUsername": "seraxis",
+    "word": "DDHMVR",
+    "wordLength": 6,
+    "lang": "tr",
+    "category": "",
+    "createdAt": "2026-06-18T11:27:07.881Z",
+    "expiresAt": "2026-06-19T11:27:07.881Z",
+    "plays": [],
+    "maxPlays": 10
+  },
+  {
+    "id": "6f2fb1e7-8c24-4baa-a631-a5507f985b7e",
+    "creatorId": 2,
+    "creatorUsername": "seraxis",
+    "word": "KALEM",
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "",
+    "createdAt": "2026-06-18T11:32:17.283Z",
+    "expiresAt": "2026-06-19T11:32:17.283Z",
+    "plays": [
+      {
+        "userId": 2,
+        "username": "seraxis",
+        "won": true,
+        "attempts": 1,
+        "playedAt": "2026-06-18T11:32:32.191Z"
+      }
+    ],
+    "maxPlays": 10
+  },
+  {
+    "id": "0a1ebefc-daae-4f8f-af4d-183fd5a70eea",
+    "creatorId": 2,
+    "creatorUsername": "seraxis",
+    "word": "SAAT",
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "",
+    "createdAt": "2026-06-18T11:49:42.385Z",
+    "expiresAt": "2026-06-19T11:49:42.385Z",
+    "plays": [
+      {
+        "userId": 2,
+        "username": "seraxis",
+        "won": true,
+        "attempts": 1,
+        "playedAt": "2026-06-18T11:49:53.877Z"
+      }
+    ],
+    "maxPlays": 10
+  },
+  {
+    "id": "86cc8627-0dc4-46a4-8e37-462505564b20",
+    "creatorId": 5,
+    "creatorUsername": "sadasd",
+    "word": "YAPRAK",
+    "wordLength": 6,
+    "lang": "tr",
+    "category": "Doğa",
+    "createdAt": "2026-06-18T17:58:44.649Z",
+    "expiresAt": "2026-06-19T17:58:44.649Z",
+    "plays": [
+      {
+        "userId": 5,
+        "username": "sadasd",
+        "won": true,
+        "attempts": 1,
+        "playedAt": "2026-06-18T17:59:00.386Z"
+      }
+    ],
+    "maxPlays": 10
+  }
+]

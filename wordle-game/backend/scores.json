@@ -1,0 +1,1789 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "username": "ahmet",
+    "won": true,
+    "attempts": 3,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "date": "2026-06-04T19:54:04.303Z"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 3,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Yazılım",
+    "date": "2026-06-04T20:25:28.607Z"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 1,
+    "wordLength": 7,
+    "lang": "tr",
+    "category": "Genel",
+    "date": "2026-06-04T20:26:29.378Z"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "username": "test2",
+    "won": true,
+    "attempts": 3,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "streak": 1,
+    "date": "2026-06-05T21:18:53.915Z"
+  },
+  {
+    "id": 5,
+    "userId": 4,
+    "username": "samet",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Spor",
+    "streak": 0,
+    "isDaily": true,
+    "dailyDate": "2026-06-15",
+    "date": "2026-06-15T09:20:36.178Z"
+  },
+  {
+    "id": 6,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 5,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Doğa",
+    "word": "TOHUM",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "present"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "present"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛🟩",
+      "⬛⬛⬛⬛🟨",
+      "⬛⬛⬛⬛🟨",
+      "⬛⬛⬛⬛🟩",
+      "⬛⬛🟨⬛⬛"
+    ],
+    "streak": 0,
+    "isDaily": true,
+    "dailyDate": "2026-06-17",
+    "date": "2026-06-17T00:45:15.134Z"
+  },
+  {
+    "id": 7,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "KOLYE",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "present",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "present",
+        "correct",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛🟨⬛⬛",
+      "⬛⬛🟨⬛⬛",
+      "⬛⬛🟨⬛⬛",
+      "🟩⬛🟩🟨⬛",
+      "🟩⬛🟩🟨⬛",
+      "🟩🟨🟩⬛⬛",
+      "🟩🟨🟩⬛⬛"
+    ],
+    "streak": 0,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-17T00:52:07.996Z"
+  },
+  {
+    "id": 8,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "KOLYE",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "present",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "present",
+        "correct",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛🟨⬛⬛",
+      "⬛⬛🟨⬛⬛",
+      "⬛⬛🟨⬛⬛",
+      "🟩⬛🟩🟨⬛",
+      "🟩⬛🟩🟨⬛",
+      "🟩🟨🟩⬛⬛",
+      "🟩🟨🟩⬛⬛"
+    ],
+    "streak": 0,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-17T00:52:08.056Z"
+  },
+  {
+    "id": 9,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Spor",
+    "word": "PASO",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "present",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "🟨🟩⬛⬛",
+      "🟨⬛⬛⬛",
+      "⬛🟩⬛⬛",
+      "⬛🟩🟩⬛",
+      "⬛🟩🟩⬛",
+      "🟩⬛🟩⬛"
+    ],
+    "streak": 0,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-17T00:56:51.930Z"
+  },
+  {
+    "id": 10,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 5,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Tarih",
+    "word": "ZAFER",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "correct",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "present",
+        "absent",
+        "present"
+      ],
+      [
+        "present",
+        "correct",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟩⬛🟩⬛",
+      "⬛🟩🟨⬛🟨",
+      "🟨🟩⬛🟩⬛",
+      "🟩🟩⬛⬛🟩",
+      "🟩🟩🟩🟩🟩"
+    ],
+    "streak": 1,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:21:24.833Z"
+  },
+  {
+    "id": 11,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 4,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Mutfak",
+    "word": "IBRIK",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "present"
+      ],
+      [
+        "correct",
+        "present",
+        "absent",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "absent",
+        "correct",
+        "absent",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛🟨",
+      "🟩🟨⬛🟨⬛",
+      "🟩⬛🟩⬛🟩",
+      "🟩⬛🟩⬛🟩"
+    ],
+    "streak": 1,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:24:58.604Z"
+  },
+  {
+    "id": 12,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 2,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "",
+    "word": null,
+    "difficulty": "normal",
+    "guesses": [],
+    "emojiGrid": [],
+    "streak": 2,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:26:40.118Z"
+  },
+  {
+    "id": 13,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 1,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "",
+    "word": null,
+    "difficulty": "normal",
+    "guesses": [],
+    "emojiGrid": [],
+    "streak": 3,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:32:32.194Z"
+  },
+  {
+    "id": 14,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 4,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Sanat",
+    "word": "DANS",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟩⬛⬛",
+      "⬛🟩⬛⬛",
+      "🟩🟩🟩⬛",
+      "🟩🟩🟩🟩"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:35:00.293Z"
+  },
+  {
+    "id": 15,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 5,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Mutfak",
+    "word": "BOZA",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟨⬛⬛",
+      "🟩⬛⬛🟩",
+      "🟩⬛⬛🟩",
+      "🟩🟩⬛🟩",
+      "🟩🟩⬛🟩"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:39:17.374Z"
+  },
+  {
+    "id": 16,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 7,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Meslekler",
+    "word": "SAIR",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "correct",
+        "present",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟩🟨⬛",
+      "🟩⬛⬛⬛",
+      "🟩🟩⬛⬛",
+      "🟨🟨⬛⬛",
+      "🟨🟨⬛⬛",
+      "🟨🟨⬛⬛",
+      "🟨🟨⬛⬛"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:47:18.264Z"
+  },
+  {
+    "id": 17,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 7,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Spor",
+    "word": "KALE",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:48:28.706Z"
+  },
+  {
+    "id": 18,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 7,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Spor",
+    "word": "KALE",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:48:28.943Z"
+  },
+  {
+    "id": 19,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 7,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Spor",
+    "word": "KALE",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛"
+    ],
+    "streak": 4,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:48:29.326Z"
+  },
+  {
+    "id": 20,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 1,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "",
+    "word": null,
+    "difficulty": "normal",
+    "guesses": [],
+    "emojiGrid": [],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:49:53.881Z"
+  },
+  {
+    "id": 21,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 5,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Spor",
+    "word": "YUZME",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛⬛",
+      "🟩🟨🟨⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛"
+    ],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T11:51:32.077Z"
+  },
+  {
+    "id": 22,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Meslekler",
+    "word": "TERZI",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛⬛⬛"
+    ],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T12:02:18.615Z"
+  },
+  {
+    "id": 23,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "YILAN",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "🟨⬛⬛⬛⬛",
+      "🟨⬛⬛⬛⬛",
+      "🟨⬛⬛⬛⬛",
+      "🟨⬛⬛⬛⬛",
+      "🟨⬛⬛⬛⬛",
+      "🟨⬛⬛⬛⬛"
+    ],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T12:11:25.376Z"
+  },
+  {
+    "id": 24,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Tarih",
+    "word": "SELIM",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛🟩⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛⬛⬛🟩⬛",
+      "⬛⬛⬛🟩⬛",
+      "⬛⬛⬛🟩⬛",
+      "⬛⬛⬛🟩⬛"
+    ],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T12:11:57.366Z"
+  },
+  {
+    "id": 25,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Hayvanlar",
+    "word": "ZEBRA",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "present",
+        "absent",
+        "present",
+        "absent"
+      ],
+      [
+        "absent",
+        "present",
+        "present",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟨⬛⬛⬛",
+      "⬛🟨⬛⬛⬛",
+      "⬛🟨⬛⬛⬛",
+      "⬛🟨⬛⬛⬛",
+      "⬛🟨⬛🟨⬛",
+      "⬛🟨🟨⬛⬛"
+    ],
+    "streak": 5,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T12:22:39.544Z"
+  },
+  {
+    "id": 26,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 2,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Meslekler",
+    "word": "ZEKA",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟩⬛⬛",
+      "🟩🟩🟩🟩"
+    ],
+    "streak": 6,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T14:52:51.163Z"
+  },
+  {
+    "id": 27,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 3,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Meslekler",
+    "word": "VERI",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛🟩⬛",
+      "🟩🟩🟩⬛",
+      "🟩🟩🟩🟩"
+    ],
+    "streak": 7,
+    "isDaily": true,
+    "dailyDate": "2026-06-18",
+    "date": "2026-06-18T14:53:59.506Z"
+  },
+  {
+    "id": 28,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 6,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "isWeekly": true,
+    "weeklyId": "2026-W25",
+    "weeklyDay": 4,
+    "isDaily": false,
+    "isDuel": false,
+    "isTournament": false,
+    "xpEarned": 10,
+    "date": "2026-06-18T16:19:52.605Z"
+  },
+  {
+    "id": 29,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 2,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "isTournament": true,
+    "tournamentId": "tournament-2026-W25-genel",
+    "dailyDate": "2026-06-18",
+    "isDaily": false,
+    "isDuel": false,
+    "isWeekly": false,
+    "xpEarned": 260,
+    "date": "2026-06-18T16:20:35.041Z"
+  },
+  {
+    "id": 30,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 1,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "isTournament": true,
+    "tournamentId": "tournament-2026-W25-genel",
+    "dailyDate": "2026-06-18",
+    "isDaily": false,
+    "isDuel": false,
+    "isWeekly": false,
+    "xpEarned": 310,
+    "date": "2026-06-18T16:20:55.550Z"
+  },
+  {
+    "id": 31,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 2,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Sanat",
+    "word": "TANGO",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛🟩⬛⬛",
+      "🟩🟩🟩🟩🟩"
+    ],
+    "streak": 8,
+    "isDaily": true,
+    "dailyDate": "2026-06-18",
+    "date": "2026-06-18T16:27:45.976Z"
+  },
+  {
+    "id": 32,
+    "userId": 2,
+    "username": "seraxis",
+    "won": false,
+    "attempts": 5,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Sanat",
+    "word": "BOYA",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "🟩⬛⬛🟩",
+      "🟩⬛⬛🟩",
+      "🟩⬛⬛🟩",
+      "🟩🟩⬛🟩",
+      "🟩🟩⬛🟩"
+    ],
+    "streak": 8,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T16:29:24.737Z"
+  },
+  {
+    "id": 33,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 4,
+    "wordLength": 7,
+    "lang": "tr",
+    "category": "Tarih",
+    "word": "SEYAHAT",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "absent",
+        "present",
+        "present",
+        "present"
+      ],
+      [
+        "correct",
+        "absent",
+        "present",
+        "correct",
+        "absent",
+        "correct",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛🟩⬛🟩⬛",
+      "🟩⬛⬛⬛🟨🟨🟨",
+      "🟩⬛🟨🟩⬛🟩🟩",
+      "🟩🟩🟩🟩🟩🟩🟩"
+    ],
+    "streak": 9,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T16:34:09.903Z"
+  },
+  {
+    "id": 34,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 3,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "MOTOR",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "absent",
+        "absent",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛🟩⬛",
+      "🟩⬛⬛⬛🟩",
+      "🟩🟩🟩🟩🟩"
+    ],
+    "streak": 10,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T16:47:30.489Z"
+  },
+  {
+    "id": 35,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 4,
+    "wordLength": 5,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "SESÇİ",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "absent",
+        "absent",
+        "present",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "correct",
+        "absent",
+        "correct",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛⬛⬛🟨⬛",
+      "⬛⬛⬛⬛⬛",
+      "⬛🟩⬛🟩⬛",
+      "🟩🟩🟩🟩🟩"
+    ],
+    "streak": 11,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T17:24:13.841Z"
+  },
+  {
+    "id": 36,
+    "userId": 2,
+    "username": "seraxis",
+    "won": true,
+    "attempts": 2,
+    "wordLength": 6,
+    "lang": "tr",
+    "category": "Genel",
+    "word": "DAYLAK",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "correct",
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "🟩⬛⬛⬛⬛⬛",
+      "🟩🟩🟩🟩🟩🟩"
+    ],
+    "streak": 12,
+    "isDaily": true,
+    "dailyDate": "2026-06-18",
+    "date": "2026-06-18T17:32:27.018Z"
+  },
+  {
+    "id": 37,
+    "userId": 5,
+    "username": "sadasd",
+    "won": true,
+    "attempts": 4,
+    "wordLength": 4,
+    "lang": "tr",
+    "category": "Doğa",
+    "word": "DOLU",
+    "difficulty": "easy",
+    "guesses": [
+      [
+        "correct",
+        "correct",
+        "absent",
+        "absent"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "absent",
+        "correct"
+      ],
+      [
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    ],
+    "emojiGrid": [
+      "🟩🟩⬛⬛",
+      "🟩🟩⬛🟩",
+      "🟩🟩⬛🟩",
+      "🟩🟩🟩🟩"
+    ],
+    "streak": 1,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T17:57:49.500Z"
+  },
+  {
+    "id": 38,
+    "userId": 5,
+    "username": "sadasd",
+    "won": false,
+    "attempts": 5,
+    "wordLength": 4,
+    "lang": "en",
+    "category": "General",
+    "word": "OVAL",
+    "difficulty": "normal",
+    "guesses": [
+      [
+        "absent",
+        "present",
+        "absent",
+        "absent"
+      ],
+      [
+        "present",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ],
+      [
+        "absent",
+        "absent",
+        "absent",
+        "absent"
+      ]
+    ],
+    "emojiGrid": [
+      "⬛🟨⬛⬛",
+      "🟨⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛",
+      "⬛⬛⬛⬛"
+    ],
+    "streak": 1,
+    "isDaily": true,
+    "dailyDate": "2026-06-18",
+    "date": "2026-06-18T17:58:20.275Z"
+  },
+  {
+    "id": 39,
+    "userId": 5,
+    "username": "sadasd",
+    "won": true,
+    "attempts": 1,
+    "wordLength": 6,
+    "lang": "tr",
+    "category": "Doğa",
+    "word": null,
+    "difficulty": "normal",
+    "guesses": [],
+    "emojiGrid": [],
+    "streak": 2,
+    "isDaily": false,
+    "dailyDate": null,
+    "date": "2026-06-18T17:59:00.392Z"
+  }
+]

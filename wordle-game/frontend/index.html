@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexicon TR/EN</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#080b14" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+  <link rel="stylesheet" href="style.css?v=20260618" />
+</head>
+<body>
+
+  <canvas id="confettiCanvas"></canvas>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- ========= EKRAN 1: AUTH ========= -->
+  <div class="screen active" id="screenAuth">
+
+    <!-- Tema switcher — sağ üst köşe -->
+    <div class="auth-theme-wrap">
+      <button class="theme-toggle-btn" id="themeToggleAuth" type="button" title="Tema Değiştir">
+        <span class="theme-toggle-icon" id="themeIconAuth">🌙</span>
+        <div class="theme-toggle-track">
+          <div class="theme-toggle-thumb" id="themeThumbAuth"></div>
+        </div>
+        <span class="theme-toggle-label" id="themeLabelAuth">Koyu</span>
+      </button>
+    </div>
+
+    <div class="auth-card" id="authCard">
+      <div class="logo" id="logoText">LEXICON</div>
+      <p class="logo-sub" id="logoSub">TR / EN</p>
+
+      <div class="auth-tabs" id="authTabs">
+        <button class="auth-tab active" id="tabLogin">Giriş Yap</button>
+        <button class="auth-tab"        id="tabReg">Kayıt Ol</button>
+      </div>
+
+      <!-- Giriş -->
+      <form class="auth-form active" id="formLogin" autocomplete="off">
+        <div class="input-group">
+          <label>Kullanıcı Adı</label>
+          <input type="text" id="loginUsername" placeholder="kullanıcı adı" autocomplete="off" />
+        </div>
+        <div class="input-group">
+          <label>Şifre</label>
+          <div class="input-wrap">
+            <input type="password" id="loginPassword" placeholder="••••••" autocomplete="off" />
+            <button type="button" class="btn-eye" id="eyeLogin" title="Şifreyi göster">👁</button>
+          </div>
+        </div>
+        <div class="form-error hidden" id="loginError"></div>
+        <button type="submit" class="btn btn-primary full-width">Giriş Yap</button>
+      </form>
+
+      <!-- Kayıt -->
+      <form class="auth-form" id="formRegister" autocomplete="off">
+        <div class="input-group">
+          <label>Kullanıcı Adı <span class="hint">(min 3 karakter)</span></label>
+          <input type="text" id="regUsername" placeholder="kullanıcı adı" autocomplete="off" />
+        </div>
+        <div class="input-group">
+          <label>Şifre <span class="hint">(min 4 karakter)</span></label>
+          <div class="input-wrap">
+            <input type="password" id="regPassword" placeholder="••••••" autocomplete="off" />
+            <button type="button" class="btn-eye" id="eyeReg" title="Şifreyi göster">👁</button>
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Şifre Tekrar</label>
+          <input type="password" id="regPassword2" placeholder="••••••" autocomplete="off" />
+        </div>
+        <div class="form-error hidden" id="registerError"></div>
+        <button type="submit" class="btn btn-primary full-width">Kayıt Ol</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========= EKRAN 2: SETUP ========= -->
+  <div class="screen" id="screenSetup">
+    <header id="setupHeader">
+      <div class="header-inner">
+        <h1>LEXICON <span id="headerLangBadge">TR</span></h1>
+        <div class="header-right">
+          <span class="user-pill" id="userPill"></span>
+          <button class="btn btn-icon" id="btnStats"       title="İstatistiklerim">📊</button>
+          <button class="btn btn-icon" id="btnLeaderboard" title="Skor Tablosu">🏆</button>
+          <!-- Tema switcher -->
+          <button class="theme-toggle-btn" id="themeToggleSetup" type="button" title="Tema Değiştir">
+            <span class="theme-toggle-icon" id="themeIconSetup">🌙</span>
+            <div class="theme-toggle-track">
+              <div class="theme-toggle-thumb" id="themeThumbSetup"></div>
+            </div>
+          </button>
+          <button class="btn btn-icon" id="btnLogout"      title="Çıkış">⏻</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="setup-card" id="setupCard">
+      <div class="setup-section">
+        <p class="setup-label">Dil / Language</p>
+        <div class="toggle-group" id="langToggle">
+          <button class="toggle-btn active" data-val="tr">🇹🇷 Türkçe</button>
+          <button class="toggle-btn"        data-val="en">🇬🇧 English</button>
+        </div>
+      </div>
+
+      <!-- MOD SEÇİMİ: Klasik / Günlük / Haftalık / Turnuva / Düello -->
+      <div class="setup-section">
+        <p class="setup-label" id="labelMode">Oyun Modu</p>
+        <div class="toggle-group mode-toggle-group" id="modeToggle">
+          <button class="toggle-btn active" data-val="classic">🎮 Klasik</button>
+          <button class="toggle-btn"        data-val="daily">📅 Günlük</button>
+          <button class="toggle-btn"        data-val="weekly">📆 Haftalık</button>
+          <button class="toggle-btn"        data-val="tournament">🏆 Turnuva</button>
+          <button class="toggle-btn"        data-val="duel">⚔️ Düello</button>
+        </div>
+      </div>
+
+      <!-- ZORLUK SEVİYESİ -->
+      <div class="setup-section" id="sectionDifficulty">
+        <p class="setup-label" id="labelDifficulty">Zorluk</p>
+        <div class="toggle-group" id="difficultyToggle">
+          <button class="toggle-btn"        data-val="easy">😊 Kolay</button>
+          <button class="toggle-btn active" data-val="normal">🎯 Normal</button>
+          <button class="toggle-btn"        data-val="hard">🔥 Zor</button>
+        </div>
+        <p class="difficulty-hint" id="difficultyHint"></p>
+      </div>
+
+      <div class="setup-section" id="sectionWordLen">
+        <p class="setup-label" id="labelWordLen">Kaç Harfli?</p>
+        <div class="toggle-group" id="lengthToggle">
+          <button class="toggle-btn"        data-val="4">4</button>
+          <button class="toggle-btn active" data-val="5">5</button>
+          <button class="toggle-btn"        data-val="6">6</button>
+          <button class="toggle-btn"        data-val="7">7</button>
+        </div>
+      </div>
+      <div class="setup-section" id="sectionCategory">
+        <p class="setup-label" id="labelCategory">Kategori</p>
+        <select id="categorySelect"><option value="">Rastgele</option></select>
+      </div>
+
+      <!-- Ses toggle -->
+      <div class="setup-section sound-row">
+        <p class="setup-label" id="labelSound">Ses Efektleri</p>
+        <label class="switch">
+          <input type="checkbox" id="soundToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- Günlük mod bilgi kartı -->
+      <div class="daily-info-card hidden" id="dailyInfoCard">
+        <div class="daily-info-icon">📅</div>
+        <div class="daily-info-text">
+          <div class="daily-info-title" id="dailyInfoTitle">Bugünün Kelimesi</div>
+          <div class="daily-info-sub" id="dailyInfoSub">Her gün yeni bir kelime, herkes aynı soruyu çözüyor.</div>
+          <div class="daily-played-badge hidden" id="dailyPlayedBadge">✓ Bugün oynadın</div>
+        </div>
+      </div>
+
+      <!-- Haftalık challenge kartı -->
+      <div class="mode-info-card hidden" id="weeklyInfoCard">
+        <div class="weekly-header">
+          <span class="weekly-icon">📆</span>
+          <div>
+            <div class="weekly-title" id="weeklyTitle">Haftalık Challenge</div>
+            <div class="weekly-sub" id="weeklySub">7 günlük kelime serisi</div>
+          </div>
+        </div>
+        <div class="weekly-days" id="weeklyDays"></div>
+        <div class="weekly-progress" id="weeklyProgress">0/7 gün tamamlandı</div>
+      </div>
+
+      <!-- Turnuva kartı -->
+      <div class="mode-info-card hidden" id="tournamentInfoCard">
+        <div class="weekly-header">
+          <span class="weekly-icon">🏆</span>
+          <div>
+            <div class="weekly-title" id="tournamentTitle">Turnuva</div>
+            <div class="weekly-sub" id="tournamentSub">Kategori yarışması</div>
+          </div>
+        </div>
+        <div class="weekly-progress" id="tournamentProgress"></div>
+        <div class="daily-played-badge hidden" id="tournamentPlayedBadge">✓ Bugün oynadın</div>
+      </div>
+
+      <!-- Düello kartı -->
+      <div class="mode-info-card hidden" id="duelInfoCard">
+        <div class="weekly-header">
+          <span class="weekly-icon">⚔️</span>
+          <div>
+            <div class="weekly-title">Düello Modu</div>
+            <div class="weekly-sub">Arkadaşlarınla kelime düellosu</div>
+          </div>
+        </div>
+        <div class="duel-actions">
+          <button class="btn btn-secondary" id="btnCreateDuel" style="flex:1">⚔️ Düello Oluştur</button>
+          <button class="btn btn-outline"   id="btnJoinDuel"   style="flex:1">🔗 Linki Gir</button>
+        </div>
+      </div>
+
+      <button class="btn btn-primary full-width" id="startBtn">Oyunu Başlat</button>
+    </div>
+  </div>
+
+  <!-- ========= EKRAN 3: OYUN ========= -->
+  <div class="screen" id="screenGame">
+
+    <!-- ===== NAVBAR (sadece oyun ekranında) ===== -->
+    <nav class="game-navbar" id="gameNavbar">
+
+      <!-- SOL: Logo -->
+      <div class="nav-left" id="navLeft">
+        <div class="nav-logo" id="navLogo">
+          <span class="nav-logo-text">LEXICON</span>
+          <span class="nav-logo-badge" id="navLangBadge">TR</span>
+        </div>
+        <span class="nav-cat-pill" id="navCatPill"></span>
+      </div>
+
+      <!-- ORTA: Arama -->
+      <div class="nav-search-wrap" id="navSearchWrap">
+        <div class="nav-search-box" id="navSearchBox">
+          <svg class="nav-search-icon" viewBox="0 0 20 20" fill="none">
+            <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M13 13l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="text"
+            id="navSearchInput"
+            class="nav-search-input"
+            placeholder="Kelime ara…"
+            autocomplete="off"
+            maxlength="12"
+          />
+          <button class="nav-search-clear hidden" id="navSearchClear" type="button">✕</button>
+        </div>
+        <!-- Arama Sonucu Dropdown -->
+        <div class="nav-search-result hidden" id="navSearchResult"></div>
+      </div>
+
+      <!-- SAĞ: Kullanıcı -->
+      <div class="nav-right" id="navRight">
+        <!-- XP Chip -->
+        <button class="nav-xp-chip" id="navXpChip" type="button" title="Seviye Detayı">
+          <span class="nav-xp-icon" id="navXpIcon">🌱</span>
+          <span class="nav-xp-level" id="navXpLevel">Lv.1</span>
+          <div class="nav-xp-bar-wrap">
+            <div class="nav-xp-bar" id="navXpBar" style="width:0%"></div>
+          </div>
+          <span class="nav-xp-pct" id="navXpPct">0%</span>
+        </button>
+
+        <!-- Timer -->
+        <span class="nav-timer" id="timerChip">0:00</span>
+
+        <!-- Kullanıcı dropdown trigger -->
+        <button class="nav-user-btn" id="navUserBtn" type="button">
+          <span class="nav-avatar" id="navAvatar">A</span>
+          <span class="nav-username" id="navUsername">Kullanıcı</span>
+          <svg class="nav-chevron" id="navChevron" viewBox="0 0 12 8" fill="none">
+            <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Dropdown Menü -->
+        <div class="nav-dropdown hidden" id="navDropdown">
+          <div class="nav-dropdown-header">
+            <div class="nav-dd-avatar" id="navDdAvatar">A</div>
+            <div style="flex:1">
+              <div class="nav-dd-name" id="navDdName">Kullanıcı</div>
+              <div class="nav-dd-sub" id="navDdLevelSub">🌱 Acemi · Lv.1</div>
+              <!-- XP bar dropdown içinde -->
+              <div class="nav-dd-xp-wrap">
+                <div class="nav-dd-xp-bar" id="navDdXpBar" style="width:0%"></div>
+              </div>
+              <div class="nav-dd-xp-label" id="navDdXpLabel">0 / 100 XP</div>
+            </div>
+          </div>
+          <div class="nav-dropdown-divider"></div>
+          <button class="nav-dd-item" id="ddStats">
+            <svg viewBox="0 0 20 20"><rect x="2" y="12" width="3" height="6" rx="1" fill="currentColor"/><rect x="8.5" y="7" width="3" height="11" rx="1" fill="currentColor"/><rect x="15" y="3" width="3" height="15" rx="1" fill="currentColor"/></svg>
+            <span id="ddStatsLabel">İstatistiklerim</span>
+          </button>
+          <button class="nav-dd-item" id="ddLeaderboard">
+            <svg viewBox="0 0 20 20"><path d="M10 2l2.4 5 5.6.8-4 3.9.9 5.3L10 14.5l-4.9 2.5.9-5.3L2 7.8l5.6-.8L10 2z" fill="currentColor"/></svg>
+            <span id="ddLbLabel">Skor Tablosu</span>
+          </button>
+          <button class="nav-dd-item" id="ddBadges">
+            <svg viewBox="0 0 20 20"><path d="M10 2l1.8 5.4H17l-4.6 3.3 1.8 5.4L10 13l-4.2 3.1 1.8-5.4L3 7.4h5.2z" fill="currentColor"/></svg>
+            <span>Rozetlerim</span>
+          </button>
+          <div class="nav-dropdown-divider"></div>
+          <!-- Tema toggle inline -->
+          <div class="nav-dd-item nav-dd-theme">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M10 2a8 8 0 100 16A8 8 0 0010 2z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 2v16M2 10h16" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2"/>
+            </svg>
+            <span id="ddThemeLabel">Açık Tema</span>
+            <div style="margin-left:auto">
+              <button class="theme-toggle-btn" id="themeToggleNav" type="button" style="padding:5px 10px;border-radius:14px;">
+                <span class="theme-toggle-icon" id="themeIconNav">🌙</span>
+                <div class="theme-toggle-track">
+                  <div class="theme-toggle-thumb" id="themeThumbNav"></div>
+                </div>
+              </button>
+            </div>
+          </div>
+          <!-- Ses toggle inline -->
+          <div class="nav-dd-item nav-dd-sound">
+            <svg viewBox="0 0 20 20"><path d="M3 7h3l4-4v14l-4-4H3V7z" fill="currentColor"/><path d="M14 7a5 5 0 010 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg>
+            <span id="ddSoundLabel">Ses</span>
+            <label class="switch nav-dd-switch">
+              <input type="checkbox" id="navSoundToggle" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="nav-dropdown-divider"></div>
+          <button class="nav-dd-item nav-dd-logout" id="ddLogout">
+            <svg viewBox="0 0 20 20"><path d="M7 3H4a1 1 0 00-1 1v12a1 1 0 001 1h3M13 15l4-5-4-5M17 10H8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            <span id="ddLogoutLabel">Çıkış Yap</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="game-area">
+      <div class="message" id="message"></div>
+      <div class="grid"    id="grid"></div>
+
+      <div class="joker-area">
+        <div class="joker-row">
+          <button class="btn btn-bomb" id="bombBtn">
+            💣 <span id="bombLabel">Bomba Jokeri</span>
+            <span class="badge" id="bombCount">1</span>
+          </button>
+          <button class="btn btn-hint" id="hintBtn">
+            💡 <span id="hintLabel">İpucu</span>
+            <span class="hint-dots" id="hintDots">⬜⬜⬜</span>
+          </button>
+          <!-- XP Mağazası -->
+          <button class="btn btn-shop" id="shopBtn" title="Joker Mağazası">
+            🛒
+          </button>
+        </div>
+        <div class="eliminated-letters hidden" id="eliminatedLetters"></div>
+        <!-- İpucu kartı -->
+        <div class="hint-card hidden" id="hintCard">
+          <span class="hint-card-icon">💡</span>
+          <span class="hint-card-text" id="hintCardText"></span>
+        </div>
+      </div>
+
+      <div class="keyboard" id="keyboard"></div>
+
+      <!-- Oyunu Sonlandır (Klavye Altı) -->
+      <div class="quit-btn-wrap" style="text-align: center; margin-top: 18px; margin-bottom: 8px; width: 100%; display: flex; justify-content: center;">
+        <button class="btn btn-quit" id="quitBtn" title="Oyunu Sonlandır">
+          🚪 Oyunu Sonlandır
+        </button>
+      </div>
+
+      <!-- Oyun sonu panel -->
+      <div class="end-panel hidden" id="endPanel">
+        <!-- Zorluk rozeti -->
+        <div class="end-difficulty-badge hidden" id="endDiffBadge"></div>
+        <div class="streak-info" id="streakInfo"></div>
+        <div class="share-grid"  id="shareGrid"></div>
+        <!-- Kelime tanımı -->
+        <div class="word-definition hidden" id="wordDefinition">
+          <div class="word-def-title" id="wordDefTitle"></div>
+          <div class="word-def-list"  id="wordDefList"></div>
+        </div>
+        <!-- XP Kazanım özeti -->
+        <div class="xp-summary hidden" id="xpSummary">
+          <div class="xp-summary-title" id="xpSummaryTitle">⚡ +0 XP KAZANDIN!</div>
+          <div class="xp-summary-rows" id="xpSummaryRows"></div>
+          <div class="xp-bar-wrap">
+            <div class="xp-bar-fill" id="xpBarFill" style="width:0%"></div>
+          </div>
+          <div class="xp-bar-label" id="xpBarLabel"></div>
+        </div>
+        <div class="end-buttons">
+          <button class="btn btn-secondary" id="backToHomeBtn">🏠 Ana Sayfaya Dön</button>
+          <button class="btn btn-primary" id="restartBtn">🔄 Tekrar Oyna</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ========= MODAL: SKOR TABLOSU ========= -->
+  <div class="modal-overlay hidden" id="modalLeaderboard">
+    <div class="modal" id="modalBox">
+      <div class="modal-header">
+        <h2>🏆 <span id="lbTitle">Skor Tablosu</span></h2>
+        <button class="btn btn-icon" id="btnCloseLb">✕</button>
+      </div>
+      <div class="modal-body" id="lbBody">
+        <p class="loading-text">Yükleniyor…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: İSTATİSTİK ========= -->
+  <div class="modal-overlay hidden" id="modalStats">
+    <div class="modal" id="statsBox">
+      <div class="modal-header">
+        <h2>📊 <span id="statsTitle">İstatistiklerim</span></h2>
+        <button class="btn btn-icon" id="btnCloseStats">✕</button>
+      </div>
+      <div class="modal-body" id="statsBody">
+        <p class="loading-text">Yükleniyor…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast bildirimleri -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ========= MODAL: ROZETLER ========= -->
+  <div class="modal-overlay hidden" id="modalBadges">
+    <div class="modal" id="badgesBox">
+      <div class="modal-header">
+        <h2>🏅 <span>Rozetlerim</span></h2>
+        <button class="btn btn-icon" id="btnCloseBadges">✕</button>
+      </div>
+      <div class="modal-body" id="badgesBody">
+        <p class="loading-text">Yükleniyor…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: OYUNU BIRAK ONAY ========= -->
+  <div class="modal-overlay hidden" id="modalQuit">
+    <div class="modal" id="quitBox" style="max-width:360px">
+      <div class="modal-header">
+        <h2>🚪 Oyunu Sonlandır</h2>
+        <button class="btn btn-icon" id="btnCloseQuit">✕</button>
+      </div>
+      <div class="modal-body" style="text-align:center;padding:24px">
+        <p style="color:var(--muted);font-size:0.9rem;margin-bottom:8px">
+          Oyunu sonlandırmak istediğine emin misin?
+        </p>
+        <p style="color:var(--fg);font-size:0.85rem;margin-bottom:20px">
+          XP kazanmayacaksın ve kelime sana gösterilecek.
+        </p>
+        <div style="display:flex;gap:10px;justify-content:center">
+          <button class="btn btn-outline" id="btnQuitCancel" style="min-width:100px">İptal</button>
+          <button class="btn btn-danger"  id="btnQuitConfirm" style="min-width:130px">🚪 Evet, Sonlandır</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: İPUCU ONAY ========= -->
+  <div class="modal-overlay hidden" id="modalHint">
+    <div class="modal" id="hintBox" style="max-width:380px">
+      <div class="modal-header">
+        <h2>💡 Akıllı İpucu</h2>
+        <button class="btn btn-icon" id="btnCloseHint">✕</button>
+      </div>
+      <div class="modal-body" style="text-align:center;padding:24px">
+        <p style="color:var(--muted);font-size:0.9rem;margin-bottom:20px">
+          Bu ipucu <strong style="color:var(--violet-l)">tahmin hakkını düşürmez</strong>. Devam et?
+        </p>
+        <div style="display:flex;gap:10px;justify-content:center">
+          <button class="btn btn-outline" id="btnHintCancel" style="min-width:100px">İptal</button>
+          <button class="btn btn-primary" id="btnHintConfirm" style="min-width:120px">Kullan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: DÜELLO OLUŞTUR ========= -->
+  <div class="modal-overlay hidden" id="modalDuelCreate">
+    <div class="modal" id="duelCreateBox" style="max-width:420px">
+      <div class="modal-header">
+        <h2>⚔️ Düello Oluştur</h2>
+        <button class="btn btn-icon" id="btnCloseDuelCreate">✕</button>
+      </div>
+      <div class="modal-body" id="duelCreateBody">
+        <div class="input-group">
+          <label>Kelime gir (rakipler göremez)</label>
+          <input type="text" id="duelWordInput" placeholder="ELMAS" maxlength="10" autocomplete="off"
+            style="text-transform:uppercase;letter-spacing:4px;font-family:var(--font-mono);font-size:1.1rem"/>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:6px">
+          <div class="input-group" style="flex:1">
+            <label>Dil</label>
+            <select id="duelLangSelect"><option value="tr">🇹🇷 Türkçe</option><option value="en">🇬🇧 English</option></select>
+          </div>
+          <div class="input-group" style="flex:2">
+            <label>Kategori</label>
+            <select id="duelCatSelect"><option value="">Genel</option></select>
+          </div>
+        </div>
+        <div class="form-error hidden" id="duelCreateError"></div>
+        <button class="btn btn-primary full-width" id="btnDuelGenerate" style="margin-top:16px">
+          ⚔️ Düello Linki Oluştur
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: DÜELLO LİNKİ ========= -->
+  <div class="modal-overlay hidden" id="modalDuelLink">
+    <div class="modal" id="duelLinkBox" style="max-width:420px">
+      <div class="modal-header">
+        <h2>✅ Düello Hazır!</h2>
+        <button class="btn btn-icon" id="btnCloseDuelLink">✕</button>
+      </div>
+      <div class="modal-body" style="text-align:center;padding:20px 24px">
+        <div class="duel-link-display" id="duelLinkDisplay"></div>
+        <div style="display:flex;gap:10px;margin-top:16px">
+          <button class="btn btn-outline" id="btnCopyDuelLink" style="flex:1">📋 Kopyala</button>
+          <button class="btn btn-secondary" id="btnWhatsApp" style="flex:1">📱 WhatsApp</button>
+        </div>
+        <p style="color:var(--muted);font-size:0.75rem;margin-top:12px">Link 24 saat geçerli · Max 10 oyuncu</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: DÜELLO GİR ========= -->
+  <div class="modal-overlay hidden" id="modalDuelJoin">
+    <div class="modal" id="duelJoinBox" style="max-width:380px">
+      <div class="modal-header">
+        <h2>🔗 Düelloya Katıl</h2>
+        <button class="btn btn-icon" id="btnCloseDuelJoin">✕</button>
+      </div>
+      <div class="modal-body" style="padding:20px 24px">
+        <div class="input-group">
+          <label>Düello Linki veya ID</label>
+          <input type="text" id="duelJoinInput" placeholder="https://... veya duel-id" autocomplete="off"/>
+        </div>
+        <button class="btn btn-primary full-width" id="btnDuelJoin" style="margin-top:16px">
+          ⚔️ Katıl
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= MODAL: JOKER MAĞAZASI ========= -->
+  <div class="modal-overlay hidden" id="modalShop">
+    <div class="modal" id="shopBox" style="max-width:400px">
+      <div class="modal-header">
+        <h2>🛒 <span>Joker Mağazası</span></h2>
+        <button class="btn btn-icon" id="btnCloseShop">✕</button>
+      </div>
+      <div class="modal-body" id="shopBody">
+        <div class="shop-xp-row">
+          <span class="shop-xp-label">Mevcut XP</span>
+          <span class="shop-xp-val" id="shopXpVal">0 XP</span>
+        </div>
+        <div id="shopItemList" class="shop-item-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========= ONBOARDING TURU ========= -->
+  <div class="onboarding-overlay hidden" id="onboardingOverlay">
+    <div class="onboarding-card" id="onboardingCard">
+      <!-- Step içeriği JS tarafından doldurulur -->
+      <div class="onboarding-body" id="onboardingBody"></div>
+      <div class="onboarding-footer">
+        <button class="btn btn-outline onboarding-skip" id="onboardingSkip">Atla</button>
+        <div class="onboarding-dots" id="onboardingDots"></div>
+        <button class="btn btn-primary onboarding-next" id="onboardingNext">İleri →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20260618"></script>
+</body>
+</html>

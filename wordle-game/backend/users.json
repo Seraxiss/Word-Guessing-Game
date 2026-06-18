@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "username": "ahmet",
+    "password": "1234",
+    "createdAt": "2026-06-04T19:53:40.015Z"
+  },
+  {
+    "id": 2,
+    "username": "seraxis",
+    "createdAt": "2026-06-04T20:03:25.132Z",
+    "streak": 12,
+    "bestStreak": 12,
+    "lastWonDate": "2026-06-18T17:32:27.017Z",
+    "passwordHash": "$2b$10$4LD9CAfuuu88rfYJRhXdR.hvWXwzBCyxKqMFhBe/Eoyp5CAK2EF8a",
+    "jokers": {
+      "bomb": 0,
+      "hint": 0
+    },
+    "xp": 3305,
+    "totalXp": 3305,
+    "level": 8,
+    "badges": [
+      {
+        "id": "first_win",
+        "name": "İlk Zafer",
+        "icon": "🎯",
+        "earnedAt": "2026-06-17T00:45:15.142Z"
+      },
+      {
+        "id": "perfect_1",
+        "name": "Tek Hamlede",
+        "icon": "⭐",
+        "earnedAt": "2026-06-17T00:45:15.142Z"
+      },
+      {
+        "id": "streak_3",
+        "name": "Üçlü Seri",
+        "icon": "⚡",
+        "earnedAt": "2026-06-18T11:32:32.223Z"
+      },
+      {
+        "id": "streak_7",
+        "name": "Hafta Ustası",
+        "icon": "🔥",
+        "earnedAt": "2026-06-18T14:53:59.518Z"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "username": "test2",
+    "passwordHash": "$2b$10$UIzfUzTJ5ILZqE0b/tKd0u.T6Z2kbHdLy2txn5ILx69yfTFuWX4me",
+    "createdAt": "2026-06-05T21:18:53.522Z",
+    "streak": 0,
+    "bestStreak": 0,
+    "lastWonDate": null
+  },
+  {
+    "id": 4,
+    "username": "samet",
+    "passwordHash": "$2b$10$4cPgwGKTlLc5Nl..7DIsl.enuHgxAFEmTOoUHJYLnV.2jrPUYRr7e",
+    "createdAt": "2026-06-15T09:05:44.528Z",
+    "streak": 0,
+    "bestStreak": 0,
+    "lastWonDate": null
+  },
+  {
+    "id": 5,
+    "username": "sadasd",
+    "passwordHash": "$2b$10$jUqc/bkUMMksx6kdmZw4eOW4hCjOup89ljFNpROtjhd1Q9XJtaEX6",
+    "createdAt": "2026-06-18T17:56:41.025Z",
+    "streak": 2,
+    "bestStreak": 2,
+    "lastWonDate": "2026-06-18T17:59:00.391Z",
+    "jokers": {
+      "bomb": 0,
+      "hint": 0
+    },
+    "xp": 640,
+    "totalXp": 640,
+    "level": 4,
+    "badges": [
+      {
+        "id": "first_win",
+        "name": "İlk Zafer",
+        "icon": "🎯",
+        "earnedAt": "2026-06-18T17:57:49.517Z"
+      },
+      {
+        "id": "perfect_1",
+        "name": "Tek Hamlede",
+        "icon": "⭐",
+        "earnedAt": "2026-06-18T17:59:00.424Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tournament-2026-W25-genel",
+    "title": "Genel Bilgi Haftası",
+    "category": "Genel",
+    "lang": "tr",
+    "startDate": "2026-06-15T00:00:00.000Z",
+    "endDate": "2026-06-21T23:59:59.000Z",
+    "active": true,
+    "words": [
+      { "word": "RESIM",   "length": 5, "category": "Genel" },
+      { "word": "DENIZ",   "length": 5, "category": "Genel" },
+      { "word": "BULUT",   "length": 5, "category": "Genel" },
+      { "word": "KALEM",   "length": 5, "category": "Genel" },
+      { "word": "ELMAS",   "length": 5, "category": "Genel" },
+      { "word": "ARABA",   "length": 5, "category": "Genel" },
+      { "word": "KITAP",   "length": 5, "category": "Genel" }
+    ],
+    "leaderboard": [
+      {
+        "userId": 2,
+        "username": "seraxis",
+        "wins": 2,
+        "played": 2,
+        "totalAttempts": 3
+      }
+    ]
+  }
+]
